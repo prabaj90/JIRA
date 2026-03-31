@@ -1,0 +1,108 @@
+.issue-card {
+  background-color: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  padding: 12px;
+  cursor: grab;
+  transition: all 0.2s;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.issue-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  border-color: #023e8a;
+}
+
+.issue-card.dragging {
+  opacity: 0.5;
+  cursor: grabbing;
+}
+
+.issue-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.issue-id {
+  font-size: 12px;
+  font-weight: 600;
+  color: #023e8a;
+  background-color: #e3f2fd;
+  padding: 2px 6px;
+  border-radius: 3px;
+}
+
+.issue-menu {
+  display: none;
+  cursor: pointer;
+  color: #999;
+  padding: 4px;
+}
+
+.issue-card:hover .issue-menu {
+  display: block;
+}
+
+.issue-menu:hover {
+  color: #333;
+}
+
+.issue-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  margin: 0 0 8px 0;
+  line-height: 1.4;
+}
+
+.issue-footer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.priority-badge {
+  font-size: 10px;
+  font-weight: 600;
+  color: white;
+  padding: 2px 6px;
+  border-radius: 3px;
+  text-transform: capitalize;
+}
+
+.assignee-badge {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: #023e8a;
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.issue-labels {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.label {
+  font-size: 11px;
+  background-color: #f0f0f0;
+  color: #666;
+  padding: 2px 6px;
+  border-radius: 3px;
+  border: 1px solid #e0e0e0;
+}
+
+.label-overflow {
+  font-size: 11px;
+  color: #999;
+  padding: 2px 6px;
+}
